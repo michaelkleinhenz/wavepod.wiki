@@ -1,0 +1,1 @@
+This wiki is generated from [docs/guide](https://github.com/michaelkleinhenz/wavepod/tree/main/docs/guide) and the README in the repository; changes made here are overwritten. To improve a page, edit the file there.

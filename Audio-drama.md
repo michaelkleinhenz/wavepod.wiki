@@ -1,0 +1,206 @@
+WavePod has the tools for fiction and sound-rich productions: a script that knows what is recorded, voice effects, rooms and distance, a searchable sound effects library and sound design on clips. Together with [track folders](Tracks-and-mixing#track-folders), [automation](Tracks-and-mixing#automation) and [stem export](Exporting#stems) they cover a full audio drama.
+
+## Script
+
+Import the script and WavePod keeps track of every line: who speaks it, whether it is recorded and where its take is on the timeline.
+
+### Importing a script
+
+**File › Import Script…**, or **Import script…** in the script panel. Four formats work:
+
+- **Plain text** (`.txt`): one speech per line as `NAME: what they say`. A direction for the actor goes in brackets after the name: `BEN (whispering): It is late.` Lines starting with `INT.`, `EXT.`, `Scene 2`, `Szene 2` or `#` are scene headings; `Act 1`, `Akt 1`, `Chapter 1` or `Kapitel 1` start an act. Everything else is a stage direction. A line `Title: …` at the top names the script.
+- **Fountain** (`.fountain`): the plain-text screenplay format that many writing apps export (Highland, Slugline, Fade In, Beat, WriterSolo…). Character names in capitals above their words, scene headings like `INT. PLATFORM - NIGHT`. Notes `[[…]]` and boneyard `/* … */` are left out.
+- **Final Draft** (`.fdx`).
+- **PlotGod** audioplay (`.json`): the project export of a PlotGod audioplay. Every act becomes an act heading, followed by its scenes in order. Inside a scene, `NAME: (direction)` above the words is a line with its direction, the slug line (`SZENE 1 - SARAHS PRAXIS - ABEND`) is the scene heading and cues like `[SFX: …]`, `[MUSIK: …]` or `[Pause]` are stage directions. The script takes the project's name.
+
+WavePod recognises Fountain in a `.txt` file by itself. Importing again (for a revised draft) keeps the ticks of every line that stayed the same.
+
+### The script panel
+
+Open **View › Script** (`Shift+Ctrl+J`), or click **Script** in the header. It shows:
+
+- the script's progress: how many lines are recorded,
+- every character with their recorded and total lines. Click a character to see only their lines (handy in a session with one actor), click again for everyone,
+- **Tracks**: the track each character is recorded on. Characters go to the track with their name by themselves (*Anna* for ANNA, *Dr. Hill* for HILL); pick another track here,
+- the lines, scene by scene, with stage directions in grey. **Open lines only** hides what is ticked off.
+
+### Folding acts and scenes
+
+Fold away what you are not recording to keep your eyes on the scene at hand.
+
+- Click the arrow (**▾**) in front of an act or scene heading to fold it; click it again (**▸**) to unfold. A folded act hides all of its scenes. The heading still shows how many of its lines are recorded.
+- **⋯ › Show Only the Current Scene** folds every act and scene except the one with the picked line.
+- **⋯ › Fold All Acts and Scenes** leaves only the headings, an outline of the whole script. **⋯ › Unfold All** opens everything again.
+- When `Enter` ticks off the last line of a scene, the next scene unfolds by itself. Picking a scene in **Jump to scene…** unfolds it too.
+
+Acts come from the script: PlotGod acts, Fountain sections (`# Act One`), Final Draft *New Act* paragraphs and headings starting with *Act*, *Akt*, *Chapter* or *Kapitel*. Folding is remembered on this computer and never changes the episode. A PlotGod script imported before acts were recognised shows them as scenes until you import it again.
+
+### Script window for remote actors
+
+Click **⧉** in the script panel's toolbar, or choose **View › Script in New Window**, to open the script in a window of its own. Share that window in Zoom, Teams or any video call and the actor reads along while you record.
+
+- The window follows the panel: the picked line is highlighted and kept in the middle, ticks show up as you press `Enter`, and the line playing back is marked.
+- The top shows the script's title, the act and scene of the picked line and how much is recorded.
+- **A−** and **A+** (or `Ctrl` `+` / `Ctrl` `−`, or `Ctrl` and the mouse wheel) change the text size, so the script stays readable in a shared screen.
+- **All characters** shows only one character's lines in the window, for a session with one actor, while the panel still shows everyone.
+- Folded acts and scenes are folded in the window as well. Clicking and the keys work there just like in the panel.
+
+The panel can be closed while the window stays open. Closing WavePod closes the window too; click **⧉** again to close it yourself.
+
+### Ticking lines off while recording
+
+Click the box in front of a line to tick it off. WavePod notes where the playhead is, on the character's track, so the line can be found again later. In a recording session:
+
+1. Click the first line to record (or walk there with `↑` and `↓`).
+2. Record. After each line is done, press `Enter`: the line is ticked off at the playhead and the next open line is picked.
+3. `Delete` unticks the picked line.
+
+Ticked lines remember their place in the recording itself, so they stay found after cuts, moves and trims.
+
+### Lining up with the transcript
+
+**Line up** finds the lines in the recording by itself. It uses the [transcript](Transcript-and-text-editing) (and transcribes what is missing first, which needs the ElevenLabs key) and looks for each line on its character's track, allowing for misheard and missing words. Every line it finds is ticked off with its take.
+
+- When a line was recorded several times, the row says how many takes the transcript holds (for example *3 takes*). The best take is used; of equally good ones, the last, which is usually the one that was kept. To split them apart, see [Cutting around every take](#cutting-around-every-take).
+- Very short lines (*Yes.*) are only looked for between the lines around them, so they aren't matched just anywhere.
+- Lines ticked by hand keep their place, and Line up never unticks a line.
+
+### Cutting around every take
+
+When you record a line several times in one go (without [loop recording](Recording#takes-and-comping)), all takes sit one after another in the same clip. WavePod finds every one of them in the transcript and cuts the track around them, so you can listen to each take on its own and keep the best one.
+
+- Right-click a line and choose **Cut Around Every Take**. The track is split before and after each take of the line, and the clips holding the takes are selected.
+- Right-click an act or scene heading and choose **Cut Around Every Take in This Scene** (or *Act*) to do this for all of its lines, for example when you recorded the whole scene twice.
+- **⋯ › Cut Around Every Take of Every Line** does it for the whole script.
+
+Only cuts are made: nothing is removed, moved or faded, and the episode plays exactly as before. Delete the takes you don't want yourself afterwards (`Delete` on the selected clip, or a [ripple delete](Editing-clips#deleting-and-cutting) to close the gap). Each cut leaves a little room before and after a take, but never reaches into the words around it. Cutting again where the clips are already cut does nothing. Like Line up, it needs the [transcript](Transcript-and-text-editing), and the line's character on the right track.
+
+### Clip names from the script
+
+Clips that hold one line of the script are named after it: the role and the first few words, for example *ANNA: Is this the night train…*. Names are kept short (32 characters at most) and cut at a word.
+
+- **Cut Around Every Take** names each clip holding a take after its line, so the takes of a line are easy to tell apart on the timeline.
+- **Line up**, and lines ticked while recording, name a clip when it holds exactly that one line and not much more, for example when you record each line on its own.
+- Clips you have [renamed](Editing-clips#clip-names) keep their name. A clip with several lines keeps showing its file name.
+
+### Jumping
+
+- Click a line to jump to its take. Its time is selected too, so **Repeat** (`L`) plays it over and over. `Shift+Enter` does the same for the picked line.
+- Click an act or scene heading, or pick it in **Jump to scene…**, to jump to the first recorded line of that act or scene. The list shows the progress of each, with the scenes indented under their act.
+- While playing, the line you hear is highlighted.
+
+The **⋯** menu imports a new draft, ticks all lines off again or removes the script (the recording stays as it is). The script is saved with the episode. AI agents can read it with the `get_script` tool. See [AI agents (MCP)](AI-agents-MCP).
+
+The script, the sound library and the transcript share the right side of the window: opening one closes the others.
+
+## Voice effects
+
+**+ Add filter…** in the FX panel has a **Voice effects (audio drama)** group:
+
+- **Devices:** Telephone, Mobile phone, Old radio, Walkie-talkie, Megaphone.
+- **Where it sounds from:** Next room, Outdoor, Far away, Bathroom, Church, Cave, Underwater.
+- **Creatures and machines:** Robot, Broken robot, Alien, Giant / monster, Demon, Small creature, Child-like voice, Chipmunk.
+- **The unreal:** Flashback / dream, Magic / spirit, Ghost, Time travel / teleport, Dream sequence.
+
+Each voice effect adds a few ordinary filters set from their presets, so every value stays editable afterwards. The building blocks are filters of their own: **Band-pass**, **Distortion**, **Echo**, **Pitch shift** (−24 to +24 semitones, speed kept), **Ring modulator** and **Chorus / flanger**. See [Filters and effects](Filters-and-effects#built-in-filters).
+
+Put a voice effect on a whole track (a character who is always a robot) or on a single clip (one line on the phone). See [Clip filters](Filters-and-effects#clip-filters).
+
+## Places
+
+The **Places: room & distance** group puts a voice into a room with the **Room & distance** filter: close to the mic, living room, bedroom, small kitchen, bathroom, car, office, classroom, stairwell, basement, garage / warehouse, church, concert hall, cave, tunnel, forest, open field and street.
+
+Its **Distance** (in metres) moves the speaker away: the voice gets quieter, loses highs and bass, and the room takes over, as if the speaker walked away. Below 1 m it gets the bass of speaking close to the mic. Use [volume and pan automation](Tracks-and-mixing#automation) or clip filters to have a character walk past.
+
+**Decay (RT60)** is how long the room's reverb takes to die away by 60 dB, in seconds, the figure acousticians measure rooms with. **Soft surfaces** make the highs die away sooner than that. The places use the decay times of real, furnished rooms, and keep the room well below the voice, as in film and radio drama:
+
+| Place | Decay | Place | Decay |
+| --- | --- | --- | --- |
+| Car | 0.07 s | Basement | 0.9 s |
+| Close to the mic | 0.25 s | Stairwell | 1.6 s |
+| Bedroom | 0.3 s | Garage / warehouse | 1.8 s |
+| Living room | 0.4 s | Concert hall | 2.0 s |
+| Office | 0.5 s | Tunnel | 2.2 s |
+| Small kitchen | 0.55 s | Cave | 2.5 s |
+| Classroom | 0.7 s | Church | 2.8 s |
+| Bathroom (tiled) | 0.8 s | Forest, street | 0.8–0.9 s, very quiet |
+
+A room that sounds too big usually needs a shorter decay; one that sounds too reverberant needs less **Reverb** and **Reflections**. The **Reverb** filter has the same **Decay (RT60)** setting.
+
+## Impulse responses
+
+For the sound of one particular, real place, use the **Convolution reverb** filter with an impulse response (IR): a short WAV recording of how a room, car, hall or church answers a single click or sweep. Many free IR collections exist, for example the OpenAIR library, and many reverb plug-ins and sample packs come with IRs. You can also record your own: a balloon pop or a hand clap in the room, trimmed so the file starts with the bang.
+
+1. Add **Convolution reverb** from "+ Add filter".
+2. Click **Load…** and pick a WAV or AIFF file, or drop the file on the filter. WavePod copies it into the **Impulse responses** folder next to your Presets (Documents/WavePod/Impulse responses), so it can be used in every episode, template and preset.
+3. Choose it from the list next time. Files you copy into that folder (subfolders too) appear after **Look for new files**.
+
+The settings:
+
+- **Dry** and **Wet (room)** set the level of the original sound and of the room. IRs are levelled on loading, so 0 dB wet sounds about as loud as the dry voice. For dialogue in a furnished room start around −18 dB, for halls and churches around −6 dB. **Wet only** (Dry at −60 dB) gives only the room.
+- **Pre-delay** moves the room later, which keeps words clear in big spaces.
+- **Length** uses only the first part of the IR, with a short fade: the character of the room with less decay.
+- **Room low cut** and **Room high cut** shape only the room: cut lows to keep it from booming, highs for soft furnishings.
+- **Width** narrows a stereo IR.
+
+Mono IRs give the same room on both sides, stereo IRs keep their left and right. IRs are resampled to the episode's rate, and anything longer than 12 seconds is cut. The filter adds about 21 ms of latency, which WavePod compensates.
+
+Episodes refer to IRs by file name in your Impulse responses folder. To open an episode on another computer, copy that folder too; a missing IR is shown on the filter, and only the dry sound plays until you load it again.
+
+## Sound library
+
+Keep your sound effects and atmospheres in a folder and search them from inside WavePod.
+
+1. Choose the folder in **Edit › Settings… › General › Sound library** (subfolders are included).
+2. Open **View › Sound Library** (`Shift+Ctrl+B`), or click **Sounds** in the header.
+3. Type to search file and folder names, for example *door creak* or *forest wind*. Words match the start of words in the names.
+4. `↑` and `↓` walk the results and play each one (switch this off with the listen toggle). **Listen** plays the selected sound.
+5. `Enter` or a double-click inserts the sound at the playhead. Or drag a row onto any track.
+
+**Insert on** chooses where sounds go: by default a *Sound effects* track, created when needed. Right-click a sound for **Insert at the Playhead**, **Insert on a New Track**, **Fill the Selection (Loop)** and **Show in Folder**.
+
+**Fill the Selection (Loop)** repeats a sound over the selected time range with crossfades: ideal for room tone, wind, rain and other atmospheres.
+
+WAV, MP3, FLAC, Ogg, Opus, M4A and AIFF files are found. **Rescan** reads the folder again after you add sounds. Sounds you insert are copied into the episode, so it keeps working without the library.
+
+### Favourites
+
+The **★ Favourites** tab at the top of the sound library holds the sounds you use again and again: your intro and outro, jingles, intermissions, a stinger, room tone. They are part of WavePod's [app settings](Settings), not of the episode, so every episode has them.
+
+- **Add sounds…** adds audio files from anywhere on your computer; they don't have to be in the library folder.
+- In the **Library** tab, click the ☆ next to a sound (or right-click › **Add to Favourites**), or drag it onto the Favourites tab.
+- Listen, insert, drag onto a track and **Fill the Selection (Loop)** work just like in the library.
+- Right-click a favourite to **Rename…** it (`F2`), **Move Up** or **Move Down** in the list, or **Remove from Favourites** (`Delete`, or click its ★). The file itself is never deleted.
+- A favourite whose file was moved or deleted is crossed out with the path it was at.
+
+The sound library, the script and the transcript share the right side of the window: opening one closes the others.
+
+## Sound design on clips
+
+Right-click a clip › **Sound design**:
+
+- **Reverse** plays the clip backwards.
+- **Speed…** is varispeed like tape: pitch follows speed. Type `1.5`, `80 %` or semitones such as `+3 st`.
+- **Loop** turns the clip into a loop: drag its right edge to repeat it as often as you like. Dashed lines show where each repeat starts.
+- **Loop to next clip** fills the gap up to the next clip on the track (or to the end of the episode).
+- **Loop over selection** fills a time range you selected before right-clicking.
+- **Play as recorded** undoes all of it.
+
+Loop seams get a short crossfade. Fades, the volume line, splits and trims work on these clips as usual.
+
+## Takes
+
+Actors rarely get a line right the first time. Select the line and press `Alt+Shift+R` to loop-record it: every pass becomes a take, and you pick the best one, or splice the best parts of several, in the take lanes. See [Takes and comping](Recording#takes-and-comping).
+
+## Re-recording a line
+
+A single fluffed line doesn't need a whole new take of the scene: select it, arm the actor's track and press `Shift+R`. WavePod plays a few seconds before the line so the actor hears the cue, records only the selected range and crossfades the new take into the scene. The old version stays a take you can pick again. See [Punch-in](Recording#punch-in-re-record-one-line).
+
+## Typical audio drama setup
+
+1. **Track folders › Audio drama folders** creates Dialogue, SFX, Atmo and Music folders.
+2. Give each character a track in Dialogue, named like the character, with Room & distance for the scene's place.
+3. Import the script. Record each line in a loop (`Alt+Shift+R`), comp the best take and tick the line off with `Enter`, or let **Line up** find the lines afterwards. Fix single fluffed lines later with a [punch-in](Recording#punch-in-re-record-one-line) (`Shift+R`).
+4. Lay atmospheres from the sound library with **Fill the Selection (Loop)** on Atmo tracks.
+5. Tick **Duck under the other tracks** on the music to keep it under the dialogue.
+6. Export the mix and, for broadcasters or festivals, **Stems › Dialogue, music and effects** with an M&E mix. See [Exporting](Exporting#stems).
