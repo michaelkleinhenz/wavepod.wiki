@@ -51,7 +51,7 @@ Every key at a glance. Press `?` in the main window (or use **Help › Keyboard 
 | `Delete` | Delete selection (Shift: and close the gap) |
 | `Ctrl+A` | Select all clips |
 | `Shift+drag` | Select every clip in the rectangle |
-| `Shift+click clip` | Add it to the selection or take it out |
+| `Shift+click clip` | Select every clip from the last clicked one to it (rectangle across tracks) |
 | `Ctrl+Z / Ctrl+Shift+Z` | Undo / redo |
 | `Alt+Shift+N` | Normalise clip loudness |
 | `Alt (while dragging)` | Drag without snapping |
