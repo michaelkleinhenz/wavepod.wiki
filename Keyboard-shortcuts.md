@@ -36,6 +36,7 @@ Every key at a glance. Press `?` in the main window (or use **Help › Keyboard 
 | --- | --- |
 | `S` | Split at the playhead |
 | `F` | Fade the selected clips |
+| `G` | Fuse the selected clips into one (one clip: with the next one) |
 | `P` | Preview: play 2 s around the playhead, then go back (check a cut) |
 | `L` | Repeat: loop playback of the selection |
 | `Shift+Ctrl+T` | Transcript: click a word to jump, drag to select, Delete cuts, Enter or double-click changes the words (experimental) |
@@ -57,7 +58,7 @@ Every key at a glance. Press `?` in the main window (or use **Help › Keyboard 
 | `Ctrl+drag clip` | Move it with everything after it on the track |
 | `Ctrl+Shift+drag clip` | Move it with everything after it on all tracks |
 | `Double-click fade` | Change the fade shape |
-| `Right-click clip` | Clip menu: split, copy, duplicate, fades, gain, colour, note… |
+| `Right-click clip` | Clip menu: split, fuse, copy, duplicate, fades, gain, colour, note… |
 
 ## Episode
 
