@@ -28,6 +28,7 @@ New to WavePod? Start with [Installation](Installation) and then [Getting starte
 
 ## Publishing
 
+- [Video podcasts](Video-podcasts)
 - [Chapters and markers](Chapters-and-markers)
 - [Loudness](Loudness)
 - [Exporting](Exporting)

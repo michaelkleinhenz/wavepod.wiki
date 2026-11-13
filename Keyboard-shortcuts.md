@@ -61,6 +61,16 @@ Every key at a glance. Press `?` in the main window (or use **Help › Keyboard 
 | `Double-click fade` | Change the fade shape |
 | `Right-click clip` | Clip menu: split, fuse, copy, duplicate, fades, gain, colour, note… |
 
+## Video
+
+| Key | Does |
+| --- | --- |
+| `Shift+Ctrl+U` | Cameras panel: program monitor and every camera |
+| `W` | Watch through: play in a large view and switch cameras as you watch |
+| `1…9 (watch through)` | Switch to camera 1…9 (hold D for a dissolve) |
+| `Alt+1…9` | Switch to camera 1…9 at the playhead (also while playing) |
+| `Shift+Ctrl+E` | Export video |
+
 ## Episode
 
 | Key | Does |
