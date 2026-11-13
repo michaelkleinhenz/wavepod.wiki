@@ -12,6 +12,7 @@
 - [Navigating the timeline](Navigating-the-timeline)
 - [Editing clips](Editing-clips)
 - [Tracks and mixing](Tracks-and-mixing)
+- [Remote guests](Remote-guests)
 
 **Sound**
 

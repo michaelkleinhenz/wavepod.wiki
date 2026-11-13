@@ -43,6 +43,7 @@ Every key at a glance. Press `?` in the main window (or use **Help › Keyboard 
 | `Shift+Ctrl+B` | Sound library: type to search, ↑/↓ listen, Enter inserts at the playhead |
 | `Shift+Ctrl+J` | Script: ↑/↓ pick a line, Enter ticks it off at the playhead and goes to the next, Shift+Enter jumps to its take |
 | `Shift+Ctrl+K` | Clean up pauses, hesitations and retakes |
+| `Shift+Ctrl+G` | Remote guests: invite guests, let them in, see their connection and uploads |
 | `Ctrl+,` | Settings (ElevenLabs API key for transcripts) |
 | `Ctrl+X` | Ripple cut (closes the gap) |
 | `Ctrl+C / Ctrl+V` | Copy / paste at the playhead |
