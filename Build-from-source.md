@@ -77,7 +77,8 @@ launcher.
 
 `build/icon.svg` is the one source for the app, installer and web page icon.
 After editing it, `make icons` re-renders `build/icons/*.png`,
-`build/icon.png`, `build/icon.ico`, the favicons in `site/` and copies the SVG
+`build/icon.png`, `build/icon.ico`, the Microsoft Store tiles in `build/appx/`,
+the favicons in `site/` and copies the SVG
 to `site/img/icon.svg` (needs Playwright's Chromium and ImageMagick). A test
 checks the web copy matches. The icon has no lettering, so renaming the app
 only touches `productName`, `desktopName` and the `.desktop` file.
