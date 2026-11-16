@@ -1,6 +1,6 @@
 **Record and edit your podcast or audio drama like a document.** WavePod is a free, open-source multitrack recorder and editor for Linux, Windows and macOS.
 
-**[Download WavePod](https://github.com/michaelkleinhenz/wavepod/releases/latest)** · [Website](https://michaelkleinhenz.github.io/wavepod/) · [Source code](https://github.com/michaelkleinhenz/wavepod) · [Report a problem](https://github.com/michaelkleinhenz/wavepod/issues)
+**[Download WavePod](https://github.com/michaelkleinhenz/wavepod/releases/latest)** · [Website](https://michaelkleinhenz.github.io/wavepod/) · [Video tutorials](https://www.youtube.com/watch?v=IxKDB5dBFzI&list=PLXpr62VeW9pY) · [Source code](https://github.com/michaelkleinhenz/wavepod) · [Report a problem](https://github.com/michaelkleinhenz/wavepod/issues)
 
 This is WavePod's user guide. The same pages open in the app under **Help › WavePod Help** (`F1`), with full-text search and at the page for the view or dialog you are in.
 
