@@ -44,6 +44,7 @@ Every key at a glance. Press `?` in the main window (or use **Help › Keyboard 
 | `Shift+Ctrl+T` | Transcript: click a word to jump, drag to select, Delete cuts, Enter or double-click changes the words (experimental) |
 | `Shift+Ctrl+B` | Sound library: type to search, ↑/↓ listen, Enter inserts at the playhead |
 | `Shift+Ctrl+J` | Script: ↑/↓ pick a line, Enter ticks it off at the playhead and goes to the next, Shift+Enter jumps to its take |
+| `Shift+Ctrl+P` | Stage: place voices around the listener for a binaural 3D mix |
 | `Shift+Ctrl+K` | Clean up pauses, hesitations and retakes |
 | `Shift+Ctrl+G` | Remote guests: invite guests, let them in, see their connection and uploads |
 | `Ctrl+,` | Settings (ElevenLabs API key for transcripts) |
